@@ -1,0 +1,26 @@
+{
+  "name": "Ecom Clothes - Modern Fashion Store",
+  "short_name": "Ecom Clothes",
+  "description": "Modern Fashion Store with the latest trends in clothing and accessories",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon-shopping.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["shopping", "fashion", "lifestyle"],
+  "lang": "en"
+}
+
